@@ -1,0 +1,24 @@
+xem xét, đọc sơ qua, đánh dấu các phần mình hiểu, đưa vào hàng chờ (tối đa 6 - 7 cái)
+đọc sơ qua mì ăn liền.
+
+Thiếu: yêu cầu đầu ra: định lượng, chạy tốt trong đk âm thanh ntn, phân
+
+Đề tài: Hiện thực một cái ADC
+
+Op - Amps: ADC
+
+Tuần 1: kiểm soát đề tài
+
+Tuần 2: bắt đầu thực hiện, đánh giá đề tài giữa kì
+
+Tuần 3: báo cáo tiến độ: làm được, dự định sắp tới, khó khăn
+
+Tuần 4: báo cáo tiến độ, đánh giá đề tài cuối kì
+
+=> Bản nghiệm thu, sản phẩm
+
+Họp 2 lần một tuần
+
+Báo cáo tiến độ, giữa kì: làm slide
+
+Mô phỏng: Proteus, PSpice, Tina-TI

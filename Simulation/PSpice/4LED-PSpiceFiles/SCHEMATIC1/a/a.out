@@ -1,0 +1,435 @@
+
+**** 07/19/22 00:20:50 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-a"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\4LED-PSpiceFiles\SCHEMATIC1\a.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "a.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\17.4.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.1 0 SKIPBP 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 4LED
+R_R1         N00440 N00436  330 TC=0,0 
+R_R2         N00444 N00440  330 TC=0,0 
+R_R3         N00448 N00444  330 TC=0,0 
+R_R5         N00436 N00432  330 TC=0,0 
+R_R6         N00432 N00419  330 TC=0,0 
+R_R7         N00419 N00415  330 TC=0,0 
+R_R8         N00415 N00527  20890 TC=0,0 
+R_R9         0 N00448  330 TC=0,0 
+V_V1         N00527 0 5
+X_U1         N00918 N00415 N00527 0 N01296 LM358LV
+X_U2         N00918 N00432 N00527 0 N01317 LM358LV
+X_U3         N00918 N00436 N00527 0 N01342 LM358LV
+X_U4         N00918 N00440 N00527 0 N01369 LM358LV
+V_V2         N00918 0 DC 0 AC 0
++SIN 0 0.38 50 0 0 0
+R_R11         N01317 N01296  1k TC=0,0 
+R_R12         N01342 N01317  1k TC=0,0 
+R_R13         N01369 N01342  1k TC=0,0 
+R_R14         0 N01369  1k TC=0,0 
+
+**** RESUMING a.cir ****
+.END
+
+**** 07/19/22 00:20:50 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-a"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\4LED-PSpiceFiles\SCHEMATIC1\a.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.Xe_n.DVN   X_U1.Xi_nn.DVNF X_U1.Xi_np.DVNF X_U2.Xe_n.DVN   
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF   31.622780E-12  316.227800E-15  316.227800E-15   31.622780E-12 
+
+
+               X_U2.Xi_nn.DVNF X_U2.Xi_np.DVNF X_U3.Xe_n.DVN   X_U3.Xi_nn.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF  316.227800E-15  316.227800E-15   31.622780E-12  316.227800E-15 
+
+
+               X_U3.Xi_np.DVNF X_U4.Xe_n.DVN   X_U4.Xi_nn.DVNF X_U4.Xi_np.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF  316.227800E-15   31.622780E-12  316.227800E-15  316.227800E-15 
+
+
+**** 07/19/22 00:20:50 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-a"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\4LED-PSpiceFiles\SCHEMATIC1\a.sim ] 
+
+
+ ****     Resistor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U2.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U3.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U4.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+**** 07/19/22 00:20:50 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-a"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\4LED-PSpiceFiles\SCHEMATIC1\a.sim ] 
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.BB_SW      X_U1.ESD_SW     X_U1.OL_SW      X_U1.OR_SW      
+         RON   50              50               1.000000E-03     .01         
+        ROFF    1.000000E+12    1.000000E+12    1.000000E+09    1.000000E+09 
+         VON     .7              .25             .9             1.000000E-03 
+        VOFF    0               0                .8             0            
+
+
+               X_U1.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U1.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U1.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_9                X_U2.BB_SW      X_U2.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U2.OL_SW      X_U2.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U2.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U2.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U2.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_9                X_U3.BB_SW      X_U3.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U3.OL_SW      X_U3.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U3.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U3.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U3.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_9                X_U4.BB_SW      X_U4.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U4.OL_SW      X_U4.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U4.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U4.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U4.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_9 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+Reducing minimum delta to make the circuit converge.
+
+
+          JOB CONCLUDED
+
+**** 07/19/22 00:20:50 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-a"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\4LED-PSpiceFiles\SCHEMATIC1\a.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =       74.35
+  Total job time (using Solver 1)   =        1.53
+

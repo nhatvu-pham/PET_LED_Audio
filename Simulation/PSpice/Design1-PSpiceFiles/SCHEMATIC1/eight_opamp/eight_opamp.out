@@ -1,0 +1,1691 @@
+
+**** 07/15/22 10:29:02 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-eight_opamp"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\Design1-PSpiceFiles\SCHEMATIC1\eig
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "eight_opamp.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\17.4.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.1 0 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source DESIGN1
+R_R11         N44739 IN12  330 TC=0,0 
+R_R16         N44791 N44497  1k TC=0,0 
+R_R4         N43627 N44063  330 TC=0,0 
+X_U8         N43627 SIGNAL N43649 0 N44375 LM358LV
+V_V1         0 SIGNAL DC 0 AC 0
++SIN 0 3.8 50 0 0 0
+R_R19         0 N44847  1k TC=0,0 
+R_R12         0 IN12  330 TC=0,0 
+R_R6         N43691 N43705  330 TC=0,0 
+X_U2         N44739 SIGNAL N43649 0 N44791 LM358LV
+X_U5         N43989 SIGNAL N43649 0 N44015 LM358LV
+X_U9         N43691 SIGNAL N43649 0 N44533 LM358LV
+R_R15         N44497 N44263  1k TC=0,0 
+X_U10         N43705 SIGNAL N43649 0 N44847 LM358LV
+R_R20         N44847 N44533  1k TC=0,0 
+R_R10         N44523 N44739  330 TC=0,0 
+R_R9         N44253 N44523  330 TC=0,0 
+R_R14         N44263 N44015  1k TC=0,0 
+V_V3         N43649 0 DC 5V  
+X_U4         N44253 SIGNAL N43649 0 N44263 LM358LV
+R_R8         N43989 N44253  330 TC=0,0 
+R_R21         N44533 N44375  1k TC=0,0 
+R_R1         N43791 N43649  1.2k TC=0,0 
+R_R18         0 OUT12  1k TC=0,0 
+X_U1         IN12 SIGNAL N43649 0 OUT12 LM358LV
+R_R7         N43705 N43989  330 TC=0,0 
+R_R2         N43891 N43791  330 TC=0,0 
+R_R3         N43891 N44063  330 TC=0,0 
+X_U3         N44523 SIGNAL N43649 0 N44497 LM358LV
+R_R5         N43627 N43691  330 TC=0,0 
+R_R17         OUT12 N44791  1k TC=0,0 
+
+**** RESUMING eight_opamp.cir ****
+.END
+
+**** 07/15/22 10:29:02 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-eight_opamp"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\Design1-PSpiceFiles\SCHEMATIC1\eig
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U8.Xe_n.DVN   X_U8.Xi_nn.DVNF X_U8.Xi_np.DVNF X_U2.Xe_n.DVN   
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF   31.622780E-12  316.227800E-15  316.227800E-15   31.622780E-12 
+
+
+               X_U2.Xi_nn.DVNF X_U2.Xi_np.DVNF X_U5.Xe_n.DVN   X_U5.Xi_nn.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF  316.227800E-15  316.227800E-15   31.622780E-12  316.227800E-15 
+
+
+               X_U5.Xi_np.DVNF X_U9.Xe_n.DVN   X_U9.Xi_nn.DVNF X_U9.Xi_np.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF  316.227800E-15   31.622780E-12  316.227800E-15  316.227800E-15 
+
+
+               X_U10.Xe_n.DVN  X_U10.Xi_nn.DVNF 
+          IS  100.000000E-18  100.000000E-18 
+          KF   31.622780E-12  316.227800E-15 
+
+
+               X_U10.Xi_np.DVNF                X_U4.Xe_n.DVN   X_U4.Xi_nn.DVNF 
+          IS  100.000000E-18                  100.000000E-18  100.000000E-18 
+          KF  316.227800E-15                   31.622780E-12  316.227800E-15 
+
+
+               X_U4.Xi_np.DVNF X_U1.Xe_n.DVN   X_U1.Xi_nn.DVNF X_U1.Xi_np.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF  316.227800E-15   31.622780E-12  316.227800E-15  316.227800E-15 
+
+
+               X_U3.Xe_n.DVN   X_U3.Xi_nn.DVNF X_U3.Xi_np.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF   31.622780E-12  316.227800E-15  316.227800E-15 
+
+
+**** 07/15/22 10:29:02 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-eight_opamp"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\Design1-PSpiceFiles\SCHEMATIC1\eig
+
+
+ ****     Resistor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U8.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U2.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U5.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U9.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U10.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U4.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U1.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+               X_U3.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+**** 07/15/22 10:29:02 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-eight_opamp"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\Design1-PSpiceFiles\SCHEMATIC1\eig
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U8.BB_SW      X_U8.ESD_SW     X_U8.OL_SW      X_U8.OR_SW      
+         RON   50              50               1.000000E-03     .01         
+        ROFF    1.000000E+12    1.000000E+12    1.000000E+09    1.000000E+09 
+         VON     .7              .25             .9             1.000000E-03 
+        VOFF    0               0                .8             0            
+
+
+               X_U8.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U8.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U8.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U8.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U8.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U8.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U8.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U8.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U8.S_VSWITCH_9                X_U2.BB_SW      X_U2.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U2.OL_SW      X_U2.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U2.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U2.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U2.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U2.S_VSWITCH_9                X_U5.BB_SW      X_U5.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U5.OL_SW      X_U5.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U5.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U5.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U5.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U5.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U5.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U5.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U5.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U5.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U5.S_VSWITCH_9                X_U9.BB_SW      X_U9.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U9.OL_SW      X_U9.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U9.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U9.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U9.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U9.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U9.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U9.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U9.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U9.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U9.S_VSWITCH_9                X_U10.BB_SW     X_U10.ESD_SW    
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U10.OL_SW     X_U10.OR_SW     
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U10.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U10.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U10.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U10.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U10.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U10.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U10.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U10.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U10.S_VSWITCH_9               X_U4.BB_SW      X_U4.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U4.OL_SW      X_U4.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U4.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U4.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U4.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_9                X_U1.BB_SW      X_U1.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U1.OL_SW      X_U1.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U1.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U1.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U1.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U1.S_VSWITCH_9                X_U3.BB_SW      X_U3.ESD_SW     
+         RON   50                              50              50            
+        ROFF    1.000000E+12                    1.000000E+12    1.000000E+12 
+         VON     .5                              .7              .25         
+        VOFF     .1                             0               0            
+
+
+               X_U3.OL_SW      X_U3.OR_SW      
+         RON    1.000000E-03     .01         
+        ROFF    1.000000E+09    1.000000E+09 
+         VON     .9             1.000000E-03 
+        VOFF     .8             0            
+
+
+               X_U3.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U3.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U3.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U3.S_VSWITCH_9 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+Starting pseudo-transient algorithm.
+
+INFO(ORPSIM-16594): To improve Pseudotransient Convergence and Performance, set following options to relax stabilization criteria for capacitor currents and inductor voltages: PTRANABSTOL=1e-5, PTRANVNTOL=1e-4
+
+**** 07/15/22 10:29:02 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-eight_opamp"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\Design1-PSpiceFiles\SCHEMATIC1\eig
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+( IN12)     .3416  (OUT12)    4.8745  (N43627)    2.7329 (N43649)    5.0000     
+
+(N43691)    2.3913 (N43705)    2.0497 (N43791)    3.7578 (N43891)    3.4161     
+
+(N43989)    1.7081 (N44015)    4.9918 (N44063)    3.0745 (N44253)    1.3665     
+
+(N44263)    4.9918 (N44375)    4.9917 (N44497)    4.9917 (N44523)    1.0248     
+
+(N44533)    4.9890 (N44739)     .6832 (N44791)    4.9890 (N44847)    4.8745     
+
+(SIGNAL)    0.0000 (X_U1.21)  510.5900                   (X_U1.22)  510.5900    
+
+(X_U1.23) 1933.3000                   (X_U1.24) 1933.1000                       
+
+(X_U1.25) 1933.3000                   (X_U1.26) 1933.3000                       
+
+(X_U1.27)    4.8745                   (X_U1.28) 1933.0000                       
+
+(X_U1.29)   21.7730                   (X_U1.30)     .1355                       
+
+(X_U1.31)     .3416                   (X_U1.32)    2.7315                       
+
+(X_U1.33)    2.7315                   (X_U1.34)    2.4685                       
+
+(X_U1.35)    2.4685                   (X_U1.36)   12.4780                       
+
+(X_U1.37)   12.2150                   (X_U1.38)    9.2652                       
+
+(X_U1.39)    9.2652                   (X_U1.40)   12.4870                       
+
+(X_U1.41)   36.8970                   (X_U1.42)     .3443                       
+
+(X_U1.43) 138.7E-15                   (X_U1.44)    2.4685                       
+
+(X_U1.45)    1.8292                   (X_U1.46)    2.4685                       
+
+(X_U1.47)    3.1241                   (X_U1.48)    2.4682                       
+
+(X_U1.49)    2.3732                   (X_U1.50)   42.4680                       
+
+(X_U1.51)  -37.5320                   (X_U1.52)    2.4685                       
+
+(X_U1.53)    2.4685                   (X_U1.54)   12.4780                       
+
+(X_U1.55)    9.2652                   (X_U1.56)  197.4700                       
+
+(X_U1.57) -192.5300                   (X_U1.58)   12.4870                       
+
+(X_U1.59)    2.4685                   (X_U1.60)    2.4685                       
+
+(X_U1.61)    2.4685                   (X_U1.62)    2.4685                       
+
+(X_U1.63)    2.4685                   (X_U1.64)    2.4685                       
+
+(X_U1.65)    4.8728                   (X_U1.66)    4.8728                       
+
+(X_U1.67)     .1355                   (X_U1.68)    2.4702                       
+
+(X_U1.69)    2.4685                   (X_U1.70)    2.4702                       
+
+(X_U1.71)    2.4685                   (X_U1.72)    3.4685                       
+
+(X_U1.73)    7.2285                   (X_U1.74)    4.8745                       
+
+(X_U1.75)   10.7150                   (X_U1.76)     .3443                       
+
+(X_U1.77)    -.1000                   (X_U1.78)    3.5000                       
+
+(X_U1.79)     .3443                   (X_U1.80)    2.4685                       
+
+(X_U1.81) 2.471E-06                   (X_U1.82)    5.0000                       
+
+(X_U1.83)     .3443                   (X_U1.84)     .3443                       
+
+(X_U1.85)     .3446                   (X_U2.21)   21.5370                       
+
+(X_U2.22)   21.5370                   (X_U2.23)   74.9290                       
+
+(X_U2.24)   74.9220                   (X_U2.25)   74.9290                       
+
+(X_U2.26)   74.9290                   (X_U2.27)    4.9890                       
+
+(X_U2.28)   74.9140                   (X_U2.29)    3.1929                       
+
+(X_U2.30)     .0129                   (X_U2.31)     .6832                       
+
+(X_U2.32)    2.7315                   (X_U2.33)    2.7315                       
+
+(X_U2.34)    2.4685                   (X_U2.35)    2.4685                       
+
+(X_U2.36)    6.9712                   (X_U2.37)    6.7082                       
+
+(X_U2.38)    3.7582                   (X_U2.39)    3.7582                       
+
+(X_U2.40)    6.9800                   (X_U2.41)   71.0640                       
+
+(X_U2.42)     .6860                   (X_U2.43) 138.7E-15                       
+
+(X_U2.44)    2.4685                   (X_U2.45)    1.8292                       
+
+(X_U2.46)    2.4685                   (X_U2.47)    3.1241                       
+
+(X_U2.48)    2.4682                   (X_U2.49)    2.3885                       
+
+(X_U2.50)   42.4680                   (X_U2.51)  -37.5320                       
+
+(X_U2.52)    2.4685                   (X_U2.53)    2.4685                       
+
+(X_U2.54)    6.9712                   (X_U2.55)    3.7582                       
+
+(X_U2.56)  197.4700                   (X_U2.57) -192.5300                       
+
+(X_U2.58)    6.9800                   (X_U2.59)    2.4685                       
+
+(X_U2.60)    2.4685                   (X_U2.61)    2.4685                       
+
+(X_U2.62)    2.4685                   (X_U2.63)    2.4685                       
+
+(X_U2.64)    2.4685                   (X_U2.65)    4.9872                       
+
+(X_U2.66)    4.9872                   (X_U2.67)     .0129                       
+
+(X_U2.68)    2.4702                   (X_U2.69)    2.4685                       
+
+(X_U2.70)    2.4702                   (X_U2.71)    2.4685                       
+
+(X_U2.72)    3.4685                   (X_U2.73)    2.5803                       
+
+(X_U2.74)    4.9890                   (X_U2.75)    5.2082                       
+
+(X_U2.76)     .6860                   (X_U2.77)    -.1000                       
+
+(X_U2.78)    3.5000                   (X_U2.79)     .6860                       
+
+(X_U2.80)    2.4685                   (X_U2.81) 2.471E-06                       
+
+(X_U2.82)    5.0000                   (X_U2.83)     .6860                       
+
+(X_U2.84)     .6860                   (X_U2.85)     .6862                       
+
+(X_U3.21)   10.0500                   (X_U3.22)   10.0500                       
+
+(X_U3.23)   31.2800                   (X_U3.24)   31.2770                       
+
+(X_U3.25)   31.2800                   (X_U3.26)   31.2800                       
+
+(X_U3.27)    4.9917                   (X_U3.28)   31.2740                       
+
+(X_U3.29)    2.7565                   (X_U3.30)     .0101                       
+
+(X_U3.31)    1.0248                   (X_U3.32)    2.7315                       
+
+(X_U3.33)    2.7315                   (X_U3.34)    2.4685                       
+
+(X_U3.35)    2.4685                   (X_U3.36)    6.8419                       
+
+(X_U3.37)    6.5789                   (X_U3.38)    3.6289                       
+
+(X_U3.39)    3.6289                   (X_U3.40)    6.8507                       
+
+(X_U3.41)  105.2300                   (X_U3.42)    1.0276                       
+
+(X_U3.43) 138.7E-15                   (X_U3.44)    2.4685                       
+
+(X_U3.45)    1.8292                   (X_U3.46)    2.4685                       
+
+(X_U3.47)    3.1241                   (X_U3.48)    2.4683                       
+
+(X_U3.49)    2.4038                   (X_U3.50)   42.4680                       
+
+(X_U3.51)  -37.5320                   (X_U3.52)    2.4685                       
+
+(X_U3.53)    2.4685                   (X_U3.54)    6.8419                       
+
+(X_U3.55)    3.6289                   (X_U3.56)  197.4700                       
+
+(X_U3.57) -192.5300                   (X_U3.58)    6.8507                       
+
+(X_U3.59)    2.4685                   (X_U3.60)    2.4685                       
+
+(X_U3.61)    2.4685                   (X_U3.62)    2.4685                       
+
+(X_U3.63)    2.4685                   (X_U3.64)    2.4685                       
+
+(X_U3.65)    4.9899                   (X_U3.66)    4.9899                       
+
+(X_U3.67)     .0101                   (X_U3.68)    2.4702                       
+
+(X_U3.69)    2.4685                   (X_U3.70)    2.4702                       
+
+(X_U3.71)    2.4685                   (X_U3.72)    3.4685                       
+
+(X_U3.73)    2.4711                   (X_U3.74)    4.9917                       
+
+(X_U3.75)    5.0789                   (X_U3.76)    1.0276                       
+
+(X_U3.77)    -.1000                   (X_U3.78)    3.5000                       
+
+(X_U3.79)    1.0276                   (X_U3.80)    2.4685                       
+
+(X_U3.81) 2.471E-06                   (X_U3.82)    5.0000                       
+
+(X_U3.83)    1.0276                   (X_U3.84)    1.0276                       
+
+(X_U3.85)    1.0278                   (X_U4.21)    9.7807                       
+
+(X_U4.22)    9.7807                   (X_U4.23)   30.2550                       
+
+(X_U4.24)   30.2520                   (X_U4.25)   30.2550                       
+
+(X_U4.26)   30.2550                   (X_U4.27)    4.9918                       
+
+(X_U4.28)   30.2490                   (X_U4.29)    2.7463                       
+
+(X_U4.30)     .0100                   (X_U4.31)    1.3665                       
+
+(X_U4.32)    2.7315                   (X_U4.33)    2.7315                       
+
+(X_U4.34)    2.4685                   (X_U4.35)    2.4685                       
+
+(X_U4.36)    6.8388                   (X_U4.37)    6.5758                       
+
+(X_U4.38)    3.6258                   (X_U4.39)    3.6258                       
+
+(X_U4.40)    6.8476                   (X_U4.41)  139.4000                       
+
+(X_U4.42)    1.3693                   (X_U4.43) 138.7E-15                       
+
+(X_U4.44)    2.4685                   (X_U4.45)    1.8292                       
+
+(X_U4.46)    2.4685                   (X_U4.47)    3.1241                       
+
+(X_U4.48)    2.4683                   (X_U4.49)    2.4191                       
+
+(X_U4.50)   42.4680                   (X_U4.51)  -37.5320                       
+
+(X_U4.52)    2.4685                   (X_U4.53)    2.4685                       
+
+(X_U4.54)    6.8388                   (X_U4.55)    3.6258                       
+
+(X_U4.56)  197.4700                   (X_U4.57) -192.5300                       
+
+(X_U4.58)    6.8476                   (X_U4.59)    2.4685                       
+
+(X_U4.60)    2.4685                   (X_U4.61)    2.4685                       
+
+(X_U4.62)    2.4685                   (X_U4.63)    2.4685                       
+
+(X_U4.64)    2.4685                   (X_U4.65)    4.9900                       
+
+(X_U4.66)    4.9900                   (X_U4.67)     .0100                       
+
+(X_U4.68)    2.4702                   (X_U4.69)    2.4685                       
+
+(X_U4.70)    2.4702                   (X_U4.71)    2.4685                       
+
+(X_U4.72)    3.4685                   (X_U4.73)    2.4685                       
+
+(X_U4.74)    4.9918                   (X_U4.75)    5.0758                       
+
+(X_U4.76)    1.3693                   (X_U4.77)    -.1000                       
+
+(X_U4.78)    3.5000                   (X_U4.79)    1.3693                       
+
+(X_U4.80)    2.4685                   (X_U4.81) 2.471E-06                       
+
+(X_U4.82)    5.0000                   (X_U4.83)    1.3693                       
+
+(X_U4.84)    1.3693                   (X_U4.85)    1.3695                       
+
+(X_U5.21)    9.7744                   (X_U5.22)    9.7744                       
+
+(X_U5.23)   30.2310                   (X_U5.24)   30.2280                       
+
+(X_U5.25)   30.2310                   (X_U5.26)   30.2310                       
+
+(X_U5.27)    4.9918                   (X_U5.28)   30.2250                       
+
+(X_U5.29)    2.7460                   (X_U5.30)     .0100                       
+
+(X_U5.31)    1.7081                   (X_U5.32)    2.7315                       
+
+(X_U5.33)    2.7315                   (X_U5.34)    2.4685                       
+
+(X_U5.35)    2.4685                   (X_U5.36)    6.8387                       
+
+(X_U5.37)    6.5757                   (X_U5.38)    3.6257                       
+
+(X_U5.39)    3.6257                   (X_U5.40)    6.8476                       
+
+(X_U5.41)  173.5600                   (X_U5.42)    1.7110                       
+
+(X_U5.43) 138.7E-15                   (X_U5.44)    2.4685                       
+
+(X_U5.45)    1.8292                   (X_U5.46)    2.4685                       
+
+(X_U5.47)    3.1241                   (X_U5.48)    2.4684                       
+
+(X_U5.49)    2.4344                   (X_U5.50)   42.4680                       
+
+(X_U5.51)  -37.5320                   (X_U5.52)    2.4685                       
+
+(X_U5.53)    2.4685                   (X_U5.54)    6.8387                       
+
+(X_U5.55)    3.6257                   (X_U5.56)  197.4700                       
+
+(X_U5.57) -192.5300                   (X_U5.58)    6.8476                       
+
+(X_U5.59)    2.4685                   (X_U5.60)    2.4685                       
+
+(X_U5.61)    2.4685                   (X_U5.62)    2.4685                       
+
+(X_U5.63)    2.4685                   (X_U5.64)    2.4685                       
+
+(X_U5.65)    4.9900                   (X_U5.66)    4.9900                       
+
+(X_U5.67)     .0100                   (X_U5.68)    2.4702                       
+
+(X_U5.69)    2.4685                   (X_U5.70)    2.4702                       
+
+(X_U5.71)    2.4685                   (X_U5.72)    3.4685                       
+
+(X_U5.73)    2.4685                   (X_U5.74)    4.9918                       
+
+(X_U5.75)    5.0757                   (X_U5.76)    1.7110                       
+
+(X_U5.77)    -.1000                   (X_U5.78)    3.5000                       
+
+(X_U5.79)    1.7110                   (X_U5.80)    2.4685                       
+
+(X_U5.81) 2.471E-06                   (X_U5.82)    5.0000                       
+
+(X_U5.83)    1.7110                   (X_U5.84)    1.7110                       
+
+(X_U5.85)    1.7111                   (X_U8.21)   10.0570                       
+
+(X_U8.22)   10.0570                   (X_U8.23)   31.3050                       
+
+(X_U8.24)   31.3020                   (X_U8.25)   31.3050                       
+
+(X_U8.26)   31.3050                   (X_U8.27)    4.9917                       
+
+(X_U8.28)   31.2990                   (X_U8.29)    2.7568                       
+
+(X_U8.30)     .0101                   (X_U8.31)    2.7329                       
+
+(X_U8.32)    2.7315                   (X_U8.33)    2.7315                       
+
+(X_U8.34)    2.4685                   (X_U8.35)    2.4685                       
+
+(X_U8.36)    6.8419                   (X_U8.37)    6.5789                       
+
+(X_U8.38)    3.6289                   (X_U8.39)    3.6289                       
+
+(X_U8.40)    6.8508                   (X_U8.41)  276.0600                       
+
+(X_U8.42)    2.7360                   (X_U8.43) 138.7E-15                       
+
+(X_U8.44)    2.4685                   (X_U8.45)    1.8292                       
+
+(X_U8.46)    2.4685                   (X_U8.47)    3.1241                       
+
+(X_U8.48)    2.4685                   (X_U8.49)    2.4803                       
+
+(X_U8.50)   42.4680                   (X_U8.51)  -37.5320                       
+
+(X_U8.52)    2.4685                   (X_U8.53)    2.4685                       
+
+(X_U8.54)    6.8419                   (X_U8.55)    3.6289                       
+
+(X_U8.56)  197.4700                   (X_U8.57) -192.5300                       
+
+(X_U8.58)    6.8508                   (X_U8.59)    2.4685                       
+
+(X_U8.60)    2.4685                   (X_U8.61)    2.4685                       
+
+(X_U8.62)    2.4685                   (X_U8.63)    2.4685                       
+
+(X_U8.64)    2.4685                   (X_U8.65)    4.9899                       
+
+(X_U8.66)    4.9899                   (X_U8.67)     .0101                       
+
+(X_U8.68)    2.4702                   (X_U8.69)    2.4685                       
+
+(X_U8.70)    2.4702                   (X_U8.71)    2.4685                       
+
+(X_U8.72)    3.4685                   (X_U8.73)    2.4712                       
+
+(X_U8.74)    4.9917                   (X_U8.75)    5.0789                       
+
+(X_U8.76)    2.7360                   (X_U8.77)    -.1000                       
+
+(X_U8.78)    3.5000                   (X_U8.79)    2.7360                       
+
+(X_U8.80)    2.4685                   (X_U8.81) 2.471E-06                       
+
+(X_U8.82)    5.0000                   (X_U8.83)    2.7359                       
+
+(X_U8.84)    2.7359                   (X_U8.85)    2.7359                       
+
+(X_U9.21)   21.5370                   (X_U9.22)   21.5370                       
+
+(X_U9.23)   74.9290                   (X_U9.24)   74.9220                       
+
+(X_U9.25)   74.9290                   (X_U9.26)   74.9290                       
+
+(X_U9.27)    4.9890                   (X_U9.28)   74.9150                       
+
+(X_U9.29)    3.1929                   (X_U9.30)     .0129                       
+
+(X_U9.31)    2.3913                   (X_U9.32)    2.7315                       
+
+(X_U9.33)    2.7315                   (X_U9.34)    2.4685                       
+
+(X_U9.35)    2.4685                   (X_U9.36)    6.9712                       
+
+(X_U9.37)    6.7082                   (X_U9.38)    3.7582                       
+
+(X_U9.39)    3.7582                   (X_U9.40)    6.9800                       
+
+(X_U9.41)  241.9000                   (X_U9.42)    2.3943                       
+
+(X_U9.43) 138.7E-15                   (X_U9.44)    2.4685                       
+
+(X_U9.45)    1.8292                   (X_U9.46)    2.4685                       
+
+(X_U9.47)    3.1241                   (X_U9.48)    2.4685                       
+
+(X_U9.49)    2.4650                   (X_U9.50)   42.4680                       
+
+(X_U9.51)  -37.5320                   (X_U9.52)    2.4685                       
+
+(X_U9.53)    2.4685                   (X_U9.54)    6.9712                       
+
+(X_U9.55)    3.7582                   (X_U9.56)  197.4700                       
+
+(X_U9.57) -192.5300                   (X_U9.58)    6.9800                       
+
+(X_U9.59)    2.4685                   (X_U9.60)    2.4685                       
+
+(X_U9.61)    2.4685                   (X_U9.62)    2.4685                       
+
+(X_U9.63)    2.4685                   (X_U9.64)    2.4685                       
+
+(X_U9.65)    4.9872                   (X_U9.66)    4.9872                       
+
+(X_U9.67)     .0129                   (X_U9.68)    2.4702                       
+
+(X_U9.69)    2.4685                   (X_U9.70)    2.4702                       
+
+(X_U9.71)    2.4685                   (X_U9.72)    3.4685                       
+
+(X_U9.73)    2.5803                   (X_U9.74)    4.9890                       
+
+(X_U9.75)    5.2082                   (X_U9.76)    2.3943                       
+
+(X_U9.77)    -.1000                   (X_U9.78)    3.5000                       
+
+(X_U9.79)    2.3943                   (X_U9.80)    2.4685                       
+
+(X_U9.81) 2.471E-06                   (X_U9.82)    5.0000                       
+
+(X_U9.83)    2.3943                   (X_U9.84)    2.3943                       
+
+(X_U9.85)    2.3943                   (X_U1.MID)    2.4685                      
+
+(X_U10.21)  510.5900                  (X_U10.22)  510.5900                      
+
+(X_U10.23) 1933.3000                  (X_U10.24) 1933.1000                      
+
+(X_U10.25) 1933.3000                  (X_U10.26) 1933.3000                      
+
+(X_U10.27)    4.8745                  (X_U10.28) 1933.0000                      
+
+(X_U10.29)   21.7730                  (X_U10.30)     .1355                      
+
+(X_U10.31)    2.0497                  (X_U10.32)    2.7315                      
+
+(X_U10.33)    2.7315                  (X_U10.34)    2.4685                      
+
+(X_U10.35)    2.4685                  (X_U10.36)   12.4780                      
+
+(X_U10.37)   12.2150                  (X_U10.38)    9.2652                      
+
+(X_U10.39)    9.2652                  (X_U10.40)   12.4870                      
+
+(X_U10.41)  207.7300                  (X_U10.42)    2.0526                      
+
+(X_U10.43) 138.7E-15                  (X_U10.44)    2.4685                      
+
+(X_U10.45)    1.8292                  (X_U10.46)    2.4685                      
+
+(X_U10.47)    3.1241                  (X_U10.48)    2.4684                      
+
+(X_U10.49)    2.4497                  (X_U10.50)   42.4680                      
+
+(X_U10.51)  -37.5320                  (X_U10.52)    2.4685                      
+
+(X_U10.53)    2.4685                  (X_U10.54)   12.4780                      
+
+(X_U10.55)    9.2652                  (X_U10.56)  197.4700                      
+
+(X_U10.57) -192.5300                  (X_U10.58)   12.4870                      
+
+(X_U10.59)    2.4685                  (X_U10.60)    2.4685                      
+
+(X_U10.61)    2.4685                  (X_U10.62)    2.4685                      
+
+(X_U10.63)    2.4685                  (X_U10.64)    2.4685                      
+
+(X_U10.65)    4.8728                  (X_U10.66)    4.8728                      
+
+(X_U10.67)     .1355                  (X_U10.68)    2.4702                      
+
+(X_U10.69)    2.4685                  (X_U10.70)    2.4702                      
+
+(X_U10.71)    2.4685                  (X_U10.72)    3.4685                      
+
+(X_U10.73)    7.2285                  (X_U10.74)    4.8745                      
+
+(X_U10.75)   10.7150                  (X_U10.76)    2.0526                      
+
+(X_U10.77)    -.1000                  (X_U10.78)    3.5000                      
+
+(X_U10.79)    2.0526                  (X_U10.80)    2.4685                      
+
+(X_U10.81) 2.471E-06                  (X_U10.82)    5.0000                      
+
+(X_U10.83)    2.0526                  (X_U10.84)    2.0526                      
+
+(X_U10.85)    2.0527                  (X_U2.MID)    2.4685                      
+
+(X_U3.MID)    2.4685                  (X_U4.MID)    2.4685                      
+
+(X_U5.MID)    2.4685                  (X_U8.MID)    2.4685                      
+
+(X_U9.MID)    2.4685                  (X_U1.ESDn) 138.7E-15                     
+
+(X_U1.ESDp)     .3416                 (X_U1.VCLP)   10.7150                     
+
+(X_U10.MID)    2.4685                 (X_U2.ESDn) 138.7E-15                     
+
+(X_U2.ESDp)     .6832                 (X_U2.VCLP)    5.2082                     
+
+(X_U3.ESDn) 138.7E-15                 (X_U3.ESDp)    1.0248                     
+
+(X_U3.VCLP)    5.0789                 (X_U4.ESDn) 138.7E-15                     
+
+(X_U4.ESDp)    1.3665                 (X_U4.VCLP)    5.0758                     
+
+(X_U5.ESDn) 138.7E-15                 (X_U5.ESDp)    1.7081                     
+
+(X_U5.VCLP)    5.0757                 (X_U8.ESDn) 138.7E-15                     
+
+(X_U8.ESDp)    2.7329                 (X_U8.VCLP)    5.0789                     
+
+(X_U9.ESDn) 138.7E-15                 (X_U9.ESDp)    2.3913                     
+
+(X_U9.VCLP)    5.2082                 (X_U1.CLAMP)   12.4870                    
+
+(X_U1.SW_OL)    3.4685                (X_U1.VCC_B)    5.0000                    
+
+(X_U1.VEE_B) 2.468E-06                (X_U1.VIMON)    7.2285                    
+
+(X_U10.ESDn) 138.7E-15                (X_U10.ESDp)    2.0497                    
+
+(X_U10.VCLP)   10.7150                (X_U2.CLAMP)    6.9800                    
+
+(X_U2.SW_OL)    3.4685                (X_U2.VCC_B)    5.0000                    
+
+(X_U2.VEE_B) 2.468E-06                (X_U2.VIMON)    2.5803                    
+
+(X_U3.CLAMP)    6.8507                (X_U3.SW_OL)    3.4685                    
+
+(X_U3.VCC_B)    5.0000                (X_U3.VEE_B) 2.468E-06                    
+
+(X_U3.VIMON)    2.4711                (X_U4.CLAMP)    6.8476                    
+
+(X_U4.SW_OL)    3.4685                (X_U4.VCC_B)    5.0000                    
+
+(X_U4.VEE_B) 2.468E-06                (X_U4.VIMON)    2.4685                    
+
+(X_U5.CLAMP)    6.8476                (X_U5.SW_OL)    3.4685                    
+
+(X_U5.VCC_B)    5.0000                (X_U5.VEE_B) 2.468E-06                    
+
+(X_U5.VIMON)    2.4685                (X_U8.CLAMP)    6.8508                    
+
+(X_U8.SW_OL)    3.4685                (X_U8.VCC_B)    5.0000                    
+
+(X_U8.VEE_B) 2.468E-06                (X_U8.VIMON)    2.4712                    
+
+(X_U9.CLAMP)    6.9800                (X_U9.SW_OL)    3.4685                    
+
+(X_U9.VCC_B)    5.0000                (X_U9.VEE_B) 2.468E-06                    
+
+(X_U9.VIMON)    2.5803                (X_U1.VOUT_S)    4.8745                   
+
+(X_U1.VSENSE)   12.4870               (X_U1.Xe_n.3)    0.0000                   
+
+(X_U1.Xe_n.4)    0.0000               (X_U1.Xe_n.5)    0.0000                   
+
+(X_U1.Xe_n.6)    0.0000               (X_U1.Xe_n.7)     .8338                   
+
+(X_U1.Xe_n.8)     .8338               (X_U10.CLAMP)   12.4870                   
+
+(X_U10.SW_OL)    3.4685               (X_U10.VCC_B)    5.0000                   
+
+(X_U10.VEE_B) 2.468E-06               (X_U10.VIMON)    7.2285                   
+
+(X_U2.VOUT_S)    4.9890               (X_U2.VSENSE)    6.9800                   
+
+(X_U2.Xe_n.3)    0.0000               (X_U2.Xe_n.4)    0.0000                   
+
+(X_U2.Xe_n.5)    0.0000               (X_U2.Xe_n.6)    0.0000                   
+
+(X_U2.Xe_n.7)     .8338               (X_U2.Xe_n.8)     .8338                   
+
+(X_U3.VOUT_S)    4.9917               (X_U3.VSENSE)    6.8507                   
+
+(X_U3.Xe_n.3)    0.0000               (X_U3.Xe_n.4)    0.0000                   
+
+(X_U3.Xe_n.5)    0.0000               (X_U3.Xe_n.6)    0.0000                   
+
+(X_U3.Xe_n.7)     .8338               (X_U3.Xe_n.8)     .8338                   
+
+(X_U4.VOUT_S)    4.9918               (X_U4.VSENSE)    6.8476                   
+
+(X_U4.Xe_n.3)    0.0000               (X_U4.Xe_n.4)    0.0000                   
+
+(X_U4.Xe_n.5)    0.0000               (X_U4.Xe_n.6)    0.0000                   
+
+(X_U4.Xe_n.7)     .8338               (X_U4.Xe_n.8)     .8338                   
+
+(X_U5.VOUT_S)    4.9918               (X_U5.VSENSE)    6.8476                   
+
+(X_U5.Xe_n.3)    0.0000               (X_U5.Xe_n.4)    0.0000                   
+
+(X_U5.Xe_n.5)    0.0000               (X_U5.Xe_n.6)    0.0000                   
+
+(X_U5.Xe_n.7)     .8338               (X_U5.Xe_n.8)     .8338                   
+
+(X_U8.VOUT_S)    4.9917               (X_U8.VSENSE)    6.8508                   
+
+(X_U8.Xe_n.3)    0.0000               (X_U8.Xe_n.4)    0.0000                   
+
+(X_U8.Xe_n.5)    0.0000               (X_U8.Xe_n.6)    0.0000                   
+
+(X_U8.Xe_n.7)     .8338               (X_U8.Xe_n.8)     .8338                   
+
+(X_U9.VOUT_S)    4.9890               (X_U9.VSENSE)    6.9800                   
+
+(X_U9.Xe_n.3)    0.0000               (X_U9.Xe_n.4)    0.0000                   
+
+(X_U9.Xe_n.5)    0.0000               (X_U9.Xe_n.6)    0.0000                   
+
+(X_U9.Xe_n.7)     .8338               (X_U9.Xe_n.8)     .8338                   
+
+(X_U1.VCC_CLP)    4.8728              (X_U1.VEE_CLP)     .1355                  
+
+(X_U1.Xi_nn.3)    0.0000              (X_U1.Xi_nn.4)    0.0000                  
+
+(X_U1.Xi_nn.5)    0.0000              (X_U1.Xi_nn.6)    0.0000                  
+
+(X_U1.Xi_nn.7)     .8338              (X_U1.Xi_nn.8)     .8338                  
+
+(X_U1.Xi_np.3)    0.0000              (X_U1.Xi_np.4)    0.0000                  
+
+(X_U1.Xi_np.5)    0.0000              (X_U1.Xi_np.6)    0.0000                  
+
+(X_U1.Xi_np.7)     .8338              (X_U1.Xi_np.8)     .8338                  
+
+(X_U10.VOUT_S)    4.8745              (X_U10.VSENSE)   12.4870                  
+
+(X_U10.Xe_n.3)    0.0000              (X_U10.Xe_n.4)    0.0000                  
+
+(X_U10.Xe_n.5)    0.0000              (X_U10.Xe_n.6)    0.0000                  
+
+(X_U10.Xe_n.7)     .8338              (X_U10.Xe_n.8)     .8338                  
+
+(X_U2.VCC_CLP)    4.9872              (X_U2.VEE_CLP)     .0129                  
+
+(X_U2.Xi_nn.3)    0.0000              (X_U2.Xi_nn.4)    0.0000                  
+
+(X_U2.Xi_nn.5)    0.0000              (X_U2.Xi_nn.6)    0.0000                  
+
+(X_U2.Xi_nn.7)     .8338              (X_U2.Xi_nn.8)     .8338                  
+
+(X_U2.Xi_np.3)    0.0000              (X_U2.Xi_np.4)    0.0000                  
+
+(X_U2.Xi_np.5)    0.0000              (X_U2.Xi_np.6)    0.0000                  
+
+(X_U2.Xi_np.7)     .8338              (X_U2.Xi_np.8)     .8338                  
+
+(X_U3.VCC_CLP)    4.9899              (X_U3.VEE_CLP)     .0101                  
+
+(X_U3.Xi_nn.3)    0.0000              (X_U3.Xi_nn.4)    0.0000                  
+
+(X_U3.Xi_nn.5)    0.0000              (X_U3.Xi_nn.6)    0.0000                  
+
+(X_U3.Xi_nn.7)     .8338              (X_U3.Xi_nn.8)     .8338                  
+
+(X_U3.Xi_np.3)    0.0000              (X_U3.Xi_np.4)    0.0000                  
+
+(X_U3.Xi_np.5)    0.0000              (X_U3.Xi_np.6)    0.0000                  
+
+(X_U3.Xi_np.7)     .8338              (X_U3.Xi_np.8)     .8338                  
+
+(X_U4.VCC_CLP)    4.9900              (X_U4.VEE_CLP)     .0100                  
+
+(X_U4.Xi_nn.3)    0.0000              (X_U4.Xi_nn.4)    0.0000                  
+
+(X_U4.Xi_nn.5)    0.0000              (X_U4.Xi_nn.6)    0.0000                  
+
+(X_U4.Xi_nn.7)     .8338              (X_U4.Xi_nn.8)     .8338                  
+
+(X_U4.Xi_np.3)    0.0000              (X_U4.Xi_np.4)    0.0000                  
+
+(X_U4.Xi_np.5)    0.0000              (X_U4.Xi_np.6)    0.0000                  
+
+(X_U4.Xi_np.7)     .8338              (X_U4.Xi_np.8)     .8338                  
+
+(X_U5.VCC_CLP)    4.9900              (X_U5.VEE_CLP)     .0100                  
+
+(X_U5.Xi_nn.3)    0.0000              (X_U5.Xi_nn.4)    0.0000                  
+
+(X_U5.Xi_nn.5)    0.0000              (X_U5.Xi_nn.6)    0.0000                  
+
+(X_U5.Xi_nn.7)     .8338              (X_U5.Xi_nn.8)     .8338                  
+
+(X_U5.Xi_np.3)    0.0000              (X_U5.Xi_np.4)    0.0000                  
+
+(X_U5.Xi_np.5)    0.0000              (X_U5.Xi_np.6)    0.0000                  
+
+(X_U5.Xi_np.7)     .8338              (X_U5.Xi_np.8)     .8338                  
+
+(X_U8.VCC_CLP)    4.9899              (X_U8.VEE_CLP)     .0101                  
+
+(X_U8.Xi_nn.3)    0.0000              (X_U8.Xi_nn.4)    0.0000                  
+
+(X_U8.Xi_nn.5)    0.0000              (X_U8.Xi_nn.6)    0.0000                  
+
+(X_U8.Xi_nn.7)     .8338              (X_U8.Xi_nn.8)     .8338                  
+
+(X_U8.Xi_np.3)    0.0000              (X_U8.Xi_np.4)    0.0000                  
+
+(X_U8.Xi_np.5)    0.0000              (X_U8.Xi_np.6)    0.0000                  
+
+(X_U8.Xi_np.7)     .8338              (X_U8.Xi_np.8)     .8338                  
+
+(X_U9.VCC_CLP)    4.9872              (X_U9.VEE_CLP)     .0129                  
+
+(X_U9.Xi_nn.3)    0.0000              (X_U9.Xi_nn.4)    0.0000                  
+
+(X_U9.Xi_nn.5)    0.0000              (X_U9.Xi_nn.6)    0.0000                  
+
+(X_U9.Xi_nn.7)     .8338              (X_U9.Xi_nn.8)     .8338                  
+
+(X_U9.Xi_np.3)    0.0000              (X_U9.Xi_np.4)    0.0000                  
+
+(X_U9.Xi_np.5)    0.0000              (X_U9.Xi_np.6)    0.0000                  
+
+(X_U9.Xi_np.7)     .8338              (X_U9.Xi_np.8)     .8338                  
+
+(X_U1.CL_CLAMP)   10.7150             (X_U10.VCC_CLP)    4.8728                 
+
+(X_U10.VEE_CLP)     .1355             (X_U10.Xi_nn.3)    0.0000                 
+
+(X_U10.Xi_nn.4)    0.0000             (X_U10.Xi_nn.5)    0.0000                 
+
+(X_U10.Xi_nn.6)    0.0000             (X_U10.Xi_nn.7)     .8338                 
+
+(X_U10.Xi_nn.8)     .8338             (X_U10.Xi_np.3)    0.0000                 
+
+(X_U10.Xi_np.4)    0.0000             (X_U10.Xi_np.5)    0.0000                 
+
+(X_U10.Xi_np.6)    0.0000             (X_U10.Xi_np.7)     .8338                 
+
+(X_U10.Xi_np.8)     .8338             (X_U2.CL_CLAMP)    5.2082                 
+
+(X_U3.CL_CLAMP)    5.0789             (X_U4.CL_CLAMP)    5.0758                 
+
+(X_U5.CL_CLAMP)    5.0757             (X_U8.CL_CLAMP)    5.0789                 
+
+(X_U9.CL_CLAMP)    5.2082             (X_U10.CL_CLAMP)   10.7150                
+
+(X_U1.CLAW_CLAMP)   10.7150           (X_U2.CLAW_CLAMP)    5.2082               
+
+(X_U3.CLAW_CLAMP)    5.0789           (X_U4.CLAW_CLAMP)    5.0758               
+
+(X_U5.CLAW_CLAMP)    5.0757           (X_U8.CLAW_CLAMP)    5.0789               
+
+(X_U9.CLAW_CLAMP)    5.2082           (X_U10.CLAW_CLAMP)   10.7150          
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -1.110E-10
+    V_V3        -1.178E-02
+    X_U8.V_GRp  -1.950E-10
+    X_U8.V_GRn   1.950E-10
+    X_U8.V_ISCp  -4.000E-11
+    X_U8.V_ISCn   4.000E-11
+    X_U8.V_ORn   0.000E+00
+    X_U8.V11     6.445E-12
+    X_U8.V_ORp   0.000E+00
+    X_U8.V12     2.630E-01
+    X_U8.V4      2.688E-06
+    X_U8.VCM_MIN   2.569E-12
+    X_U8.VCM_MAX  -1.033E-12
+    X_U8.V_OS    2.922E-13
+    X_U2.V_GRp  -1.950E-10
+    X_U2.V_GRn   1.950E-10
+    X_U2.V_ISCp  -4.000E-11
+    X_U2.V_ISCn   4.000E-11
+    X_U2.V_ORn   0.000E+00
+    X_U2.V11     6.444E-12
+    X_U2.V_ORp   0.000E+00
+    X_U2.V12     2.630E-01
+    X_U2.V4      1.118E-04
+    X_U2.VCM_MIN   2.569E-12
+    X_U2.VCM_MAX  -1.033E-12
+    X_U2.V_OS    6.305E-14
+    X_U5.V_GRp  -1.950E-10
+    X_U5.V_GRn   1.950E-10
+    X_U5.V_ISCp  -4.000E-11
+    X_U5.V_ISCn   4.000E-11
+    X_U5.V_ORn   0.000E+00
+    X_U5.V11     6.445E-12
+    X_U5.V_ORp   0.000E+00
+    X_U5.V12     2.630E-01
+    X_U5.V4      1.493E-09
+    X_U5.VCM_MIN   2.569E-12
+    X_U5.VCM_MAX  -1.032E-12
+    X_U5.V_OS    1.421E-13
+    X_U9.V_GRp  -1.950E-10
+    X_U9.V_GRn   1.950E-10
+    X_U9.V_ISCp  -4.000E-11
+    X_U9.V_ISCn   4.000E-11
+    X_U9.V_ORn   0.000E+00
+    X_U9.V11     6.444E-12
+    X_U9.V_ORp   0.000E+00
+    X_U9.V12     2.630E-01
+    X_U9.V4      1.118E-04
+    X_U9.VCM_MIN   2.569E-12
+    X_U9.VCM_MAX  -1.033E-12
+    X_U9.V_OS    2.107E-13
+    X_U10.V_GRp  -1.950E-10
+    X_U10.V_GRn   1.950E-10
+    X_U10.V_ISCp  -4.000E-11
+    X_U10.V_ISCn   4.000E-11
+    X_U10.V_ORn   0.000E+00
+    X_U10.V11    6.443E-12
+    X_U10.V_ORp   0.000E+00
+    X_U10.V12    2.630E-01
+    X_U10.V4     4.760E-03
+    X_U10.VCM_MIN   2.568E-12
+    X_U10.VCM_MAX  -1.032E-12
+    X_U10.V_OS   1.812E-13
+    X_U4.V_GRp  -1.950E-10
+    X_U4.V_GRn   1.950E-10
+    X_U4.V_ISCp  -4.000E-11
+    X_U4.V_ISCn   4.000E-11
+    X_U4.V_ORn   0.000E+00
+    X_U4.V11     6.445E-12
+    X_U4.V_ORp   0.000E+00
+    X_U4.V12     2.630E-01
+    X_U4.V4      6.168E-08
+    X_U4.VCM_MIN   2.568E-12
+    X_U4.VCM_MAX  -1.032E-12
+    X_U4.V_OS    1.221E-13
+    X_U1.V_GRp  -1.950E-10
+    X_U1.V_GRn   1.950E-10
+    X_U1.V_ISCp  -4.000E-11
+    X_U1.V_ISCn   4.000E-11
+    X_U1.V_ORn   0.000E+00
+    X_U1.V11     6.443E-12
+    X_U1.V_ORp   0.000E+00
+    X_U1.V12     2.630E-01
+    X_U1.V4      4.760E-03
+    X_U1.VCM_MIN   2.568E-12
+    X_U1.VCM_MAX  -1.033E-12
+    X_U1.V_OS    3.600E-14
+    X_U3.V_GRp  -1.950E-10
+    X_U3.V_GRn   1.950E-10
+    X_U3.V_ISCp  -4.000E-11
+    X_U3.V_ISCn   4.000E-11
+    X_U3.V_ORn   0.000E+00
+    X_U3.V11     6.444E-12
+    X_U3.V_ORp   0.000E+00
+    X_U3.V12     2.630E-01
+    X_U3.V4      2.626E-06
+    X_U3.VCM_MIN   2.569E-12
+    X_U3.VCM_MAX  -1.032E-12
+    X_U3.V_OS    7.314E-15
+
+    TOTAL POWER DISSIPATION   5.89E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 07/15/22 10:29:02 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-eight_opamp"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\Design1-PSpiceFiles\SCHEMATIC1\eig
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =       24.31
+  Total job time (using Solver 1)   =       14.02
+

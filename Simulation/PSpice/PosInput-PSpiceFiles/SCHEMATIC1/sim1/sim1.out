@@ -1,0 +1,320 @@
+
+**** 07/15/22 14:58:42 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim1"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\PosInput-PSpiceFiles\SCHEMATIC1\sim1.sim 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "sim1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\17.4.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.1 0 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source POSINPUT
+V_V1         0 SIGNAL DC 0 AC 0
++SIN 0 3.8 50 0 0 0
+X_U4         SIGNAL N32243 N32302 0 N32243 LM358LV
+V_V3         N32302 0 DC 5V  
+
+**** RESUMING sim1.cir ****
+.END
+
+**** 07/15/22 14:58:42 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim1"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\PosInput-PSpiceFiles\SCHEMATIC1\sim1.sim 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U4.Xe_n.DVN   X_U4.Xi_nn.DVNF X_U4.Xi_np.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF   31.622780E-12  316.227800E-15  316.227800E-15 
+
+
+**** 07/15/22 14:58:42 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim1"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\PosInput-PSpiceFiles\SCHEMATIC1\sim1.sim 
+
+
+ ****     Resistor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U4.R_NOISELESS 
+  T_Measured   27            
+   T_Current -273.15         
+           R    1            
+
+
+**** 07/15/22 14:58:42 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim1"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\PosInput-PSpiceFiles\SCHEMATIC1\sim1.sim 
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U4.BB_SW      X_U4.ESD_SW     X_U4.OL_SW      X_U4.OR_SW      
+         RON   50              50               1.000000E-03     .01         
+        ROFF    1.000000E+12    1.000000E+12    1.000000E+09    1.000000E+09 
+         VON     .7              .25             .9             1.000000E-03 
+        VOFF    0               0                .8             0            
+
+
+               X_U4.S_VSWITCH_1 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_2 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_3 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_4 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_5 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U4.S_VSWITCH_6 
+         RON     .01         
+        ROFF    1.000000E+12 
+         VON     .01         
+        VOFF    0            
+
+
+               X_U4.S_VSWITCH_7 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_8 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+               X_U4.S_VSWITCH_9 
+         RON   50            
+        ROFF    1.000000E+12 
+         VON     .5          
+        VOFF     .1          
+
+
+**** 07/15/22 14:58:42 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim1"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\PosInput-PSpiceFiles\SCHEMATIC1\sim1.sim 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N32243)     .0085 (N32302)    5.0000 (SIGNAL)    0.0000 (X_U4.21)   -7.1181    
+
+(X_U4.22)   -4.7136                   (X_U4.23)  -24.9120                       
+
+(X_U4.24)  -24.9090                   (X_U4.25)  -24.9120                       
+
+(X_U4.26)  -24.9120                   (X_U4.27)     .0085                       
+
+(X_U4.28)  -24.9060                   (X_U4.29)    2.2259                       
+
+(X_U4.30)     .0100                   (X_U4.31) 75.00E-15                       
+
+(X_U4.32)    2.5000                   (X_U4.33)    2.5000                       
+
+(X_U4.34)    2.5066                   (X_U4.35)    2.5066                       
+
+(X_U4.36)    1.3980                   (X_U4.37)    1.3980                       
+
+(X_U4.38)   -1.5586                   (X_U4.39)   -1.5520                       
+
+(X_U4.40)   -1.5662                   (X_U4.41)    1.9079                       
+
+(X_U4.42)     .0026                   (X_U4.43)     .0085                       
+
+(X_U4.44)    2.5000                   (X_U4.45)    1.8526                       
+
+(X_U4.46)    2.5000                   (X_U4.47)    3.1474                       
+
+(X_U4.48)    2.4996                   (X_U4.49)    2.3880                       
+
+(X_U4.50)   42.5000                   (X_U4.51)  -37.5000                       
+
+(X_U4.52)    2.5000                   (X_U4.53)    2.5000                       
+
+(X_U4.54)    1.3980                   (X_U4.55)   -1.5586                       
+
+(X_U4.56)  197.5000                   (X_U4.57) -192.5000                       
+
+(X_U4.58)   -1.5662                   (X_U4.59)    2.5000                       
+
+(X_U4.60)    2.5000                   (X_U4.61)    2.5000                       
+
+(X_U4.62)    2.5000                   (X_U4.63)    2.5000                       
+
+(X_U4.64)    2.5000                   (X_U4.65)    4.9900                       
+
+(X_U4.66)    4.9900                   (X_U4.67)     .0100                       
+
+(X_U4.68)    2.5000                   (X_U4.69)    2.5015                       
+
+(X_U4.70)    2.5000                   (X_U4.71)    2.5015                       
+
+(X_U4.72)    2.5000                   (X_U4.73)    2.5000                       
+
+(X_U4.74)     .0085                   (X_U4.75)    -.1020                       
+
+(X_U4.76)     .0026                   (X_U4.77)    -.1000                       
+
+(X_U4.78)    3.5000                   (X_U4.79)     .0026                       
+
+(X_U4.80)    2.5000                   (X_U4.81) 2.503E-06                       
+
+(X_U4.82)    5.0000                   (X_U4.83)     .0026                       
+
+(X_U4.84)     .0026                   (X_U4.85)     .0030                       
+
+(X_U4.MID)    2.5000                  (X_U4.ESDn)     .0085                     
+
+(X_U4.ESDp) 75.00E-15                 (X_U4.VCLP)    -.1020                     
+
+(X_U4.CLAMP)   -1.5662                (X_U4.SW_OL)    2.5000                    
+
+(X_U4.VCC_B)    5.0000                (X_U4.VEE_B) 2.500E-06                    
+
+(X_U4.VIMON)    2.5000                (X_U4.VOUT_S)     .0085                   
+
+(X_U4.VSENSE)   -1.5662               (X_U4.Xe_n.3)    0.0000                   
+
+(X_U4.Xe_n.4)    0.0000               (X_U4.Xe_n.5)    0.0000                   
+
+(X_U4.Xe_n.6)    0.0000               (X_U4.Xe_n.7)     .8338                   
+
+(X_U4.Xe_n.8)     .8338               (X_U4.VCC_CLP)    4.9900                  
+
+(X_U4.VEE_CLP)     .0100              (X_U4.Xi_nn.3)    0.0000                  
+
+(X_U4.Xi_nn.4)    0.0000              (X_U4.Xi_nn.5)    0.0000                  
+
+(X_U4.Xi_nn.6)    0.0000              (X_U4.Xi_nn.7)     .8338                  
+
+(X_U4.Xi_nn.8)     .8338              (X_U4.Xi_np.3)    0.0000                  
+
+(X_U4.Xi_np.4)    0.0000              (X_U4.Xi_np.5)    0.0000                  
+
+(X_U4.Xi_np.6)    0.0000              (X_U4.Xi_np.7)     .8338                  
+
+(X_U4.Xi_np.8)     .8338              (X_U4.CL_CLAMP)    -.1020                 
+
+(X_U4.CLAW_CLAMP)    -.1020           
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -7.500E-12
+    V_V3        -1.250E-04
+    X_U4.V_GRp  -1.950E-10
+    X_U4.V_GRn   1.950E-10
+    X_U4.V_ISCp  -4.000E-11
+    X_U4.V_ISCn   4.000E-11
+    X_U4.V_ORn   0.000E+00
+    X_U4.V11    -6.598E-03
+    X_U4.V_ORp   0.000E+00
+    X_U4.V12    -5.928E-12
+    X_U4.V4     -2.041E-11
+    X_U4.VCM_MIN   2.600E-12
+    X_U4.VCM_MAX  -1.001E-12
+    X_U4.V_OS   -9.277E-17
+
+    TOTAL POWER DISSIPATION   6.25E-04  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 07/15/22 14:58:42 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim1"  [ D:\Extracurricular\TickLab\MicroProject\Simulation\PSpice\PosInput-PSpiceFiles\SCHEMATIC1\sim1.sim 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  License check-out time            =        1.70
+  Total job time (using Solver 1)   =         .72
+

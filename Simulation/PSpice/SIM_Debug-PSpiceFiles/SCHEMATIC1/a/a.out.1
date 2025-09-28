@@ -1,0 +1,74 @@
+
+**** 07/15/22 10:25:39 ******* PSpice 17.4.0 (Nov 2018) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-a"  [ d:\extracurricular\ticklab\microproject\simulation\pspice\sim_debug-pspicefiles\schematic1\a.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "a.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\17.4.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.01 0 1 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source SIM_DEBUG
+R_R3         N17879 N17965  330 TC=0,0 
+R_R10         N18669 N18761  330 TC=0,0 
+R_R12         0 IN12  330 TC=0,0 
+V_V3         N17691 0 DC 5V  
+R_R11         N18761 IN12  330 TC=0,0 
+R_R8         N18407 N18535  330 TC=0,0 
+R_R7         N18285 N18407  330 TC=0,0 
+R_R1         N17707 N17691  1.2k TC=0,0 
+R_R9         N18535 N18669  330 TC=0,0 
+R_R5         N18101 N18229  330 TC=0,0 
+R_R6         N18229 N18285  330 TC=0,0 
+R_R2         N17879 N17707  330 TC=0,0 
+R_R4         N18101 N17965  330 TC=0,0 
+X_U1         IN12 SIGNAL N17691 0 OUT12 LM358LV
+V_V1         0 SIGNAL DC 0 AC 0
++SIN 0 3.8 50 0 0 0
+X_U2         N18761 SIGNAL N17691 0 N29790 LM358LV
+X_U3         N18669 SIGNAL N17691 0 N30048 LM358LV
+X_U4         N18535 SIGNAL N17691 0 N29782 LM358LV
+X_U5         N18407 SIGNAL N17691 0 N29598 LM358LV
+R_R14         N29782 N29598  1k TC=0,0 
+R_R15         N30048 N29782  1k TC=0,0 
+R_R16         N29790 N30048  1k TC=0,0 
+R_R17         OUT12 N29790  1k TC=0,0 
+R_R18         0 OUT12  1k TC=0,0 
+X_U8         N18101 SIGNAL N17691 0 N32469 LM358LV
+X_U9         N18229 SIGNAL N17691 0 N32429 LM358LV
+X_U10         N18285 SIGNAL N17691 0 N32435 LM358LV
+R_R19         0 N32435  1k TC=0,0 
+R_R20         N32435 N32429  1k TC=0,0 
+R_R21         N32429 N32469  1k TC=0,0 
+R_R22         N32469 N37562  1k TC=0,0 
+R_R23         N37562 N41860  1k TC=0,0 
+
+**** RESUMING a.cir ****
+.END
+
+ERROR(ORPSIM-15141): Less than 2 connections at node N41860.
+
